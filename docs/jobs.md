@@ -7,14 +7,14 @@
 | CIF | 12841309 |
 | Brand | Intertek |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 5, CALEA RAHOVEI, NR.266-268, CORP 61, AXELE C - D, STÂLPII 181-201, CAMERA 55A, ET.1 |
+| Location | Bucuresti |
 | Website | [https://www.intertek.com](https://www.intertek.com) |
 | Careers | [https://apply.workable.com/intertek/](https://apply.workable.com/intertek/) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-29 |
 
 ## Current Job Listings (21)
 
-_Generated: 2026-11-28T15:15:01.770Z_
+_Generated: 2026-11-29T15:16:49.303Z_
 
 ### Asset Integrity Engineering Services Sales Champion
 
@@ -27,14 +27,14 @@ _Generated: 2026-11-28T15:15:01.770Z_
 
 - **URL:** [https://apply.workable.com/j/B421527400](https://apply.workable.com/j/B421527400)
 - **Work Mode:** on-site
-- **Location:** România
+- **Location:** Tuzla
 - **Status:** scraped
 
 ### Coating Inspector Offshore
 
 - **URL:** [https://apply.workable.com/j/3D2DA7F065](https://apply.workable.com/j/3D2DA7F065)
 - **Work Mode:** on-site
-- **Location:** România
+- **Location:** Tuzla
 - **Status:** scraped
 
 ### Electrical Inspector (Owner's Engineer)
@@ -62,7 +62,7 @@ _Generated: 2026-11-28T15:15:01.770Z_
 
 - **URL:** [https://apply.workable.com/j/48F459ED15](https://apply.workable.com/j/48F459ED15)
 - **Work Mode:** on-site
-- **Location:** România
+- **Location:** Tuzla
 - **Status:** scraped
 
 ### Owner's Engineering Services (Civil & Industrial Construction) External Advisor
@@ -76,7 +76,7 @@ _Generated: 2026-11-28T15:15:01.770Z_
 
 - **URL:** [https://apply.workable.com/j/E2A015BC57](https://apply.workable.com/j/E2A015BC57)
 - **Work Mode:** on-site
-- **Location:** România
+- **Location:** Tuzla
 - **Status:** scraped
 
 ### PV Inspector
@@ -132,7 +132,7 @@ _Generated: 2026-11-28T15:15:01.770Z_
 
 - **URL:** [https://apply.workable.com/j/70A2BC0F2D](https://apply.workable.com/j/70A2BC0F2D)
 - **Work Mode:** on-site
-- **Location:** România
+- **Location:** Tuzla
 - **Status:** scraped
 
 ### Structural Integrity Engineer
