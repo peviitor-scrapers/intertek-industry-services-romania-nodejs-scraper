@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 5, CALEA RAHOVEI, NR.266-268, CORP 61, AXELE C - D, STÂLPII 181-201, CAMERA 55A, ET.1 |
 | Website | [https://www.intertek.com](https://www.intertek.com) |
 | Careers | [https://apply.workable.com/intertek/](https://apply.workable.com/intertek/) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
 ## Current Job Listings (21)
 
-_Generated: 2026-12-03T06:37:34.230Z_
+_Generated: 2026-12-04T14:30:49.535Z_
 
 ### Asset Integrity Engineering Services Sales Champion
 
