@@ -7,20 +7,27 @@
 | CIF | 12841309 |
 | Brand | Intertek |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 5, CALEA RAHOVEI, NR.266-268, CORP 61, AXELE C - D, STÂLPII 181-201, CAMERA 55A, ET.1 |
+| Location | Bucuresti |
 | Website | [https://www.intertek.com](https://www.intertek.com) |
 | Careers | [https://apply.workable.com/intertek/](https://apply.workable.com/intertek/) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
-## Current Job Listings (21)
+## Current Job Listings (22)
 
-_Generated: 2026-12-22T13:42:00.686Z_
+_Generated: 2026-12-23T13:21:40.584Z_
 
 ### Asset Integrity Engineering Services Sales Champion
 
 - **URL:** [https://apply.workable.com/j/262712504B](https://apply.workable.com/j/262712504B)
 - **Work Mode:** remote
 - **Location:** România
+- **Status:** scraped
+
+### Business Development Manager Industrial Sectors
+
+- **URL:** [https://apply.workable.com/j/D9602FFD24](https://apply.workable.com/j/D9602FFD24)
+- **Work Mode:** on-site
+- **Location:** Bucharest
 - **Status:** scraped
 
 ### Coating Inspector
