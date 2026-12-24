@@ -7,14 +7,14 @@
 | CIF | 12841309 |
 | Brand | Intertek |
 | Status | activ |
-| Location | Bucuresti |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 5, CALEA RAHOVEI, NR.266-268, CORP 61, AXELE C - D, STÂLPII 181-201, CAMERA 55A, ET.1 |
 | Website | [https://www.intertek.com](https://www.intertek.com) |
 | Careers | [https://apply.workable.com/intertek/](https://apply.workable.com/intertek/) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
-## Current Job Listings (22)
+## Current Job Listings (23)
 
-_Generated: 2026-12-23T13:21:40.584Z_
+_Generated: 2026-12-24T13:29:44.591Z_
 
 ### Asset Integrity Engineering Services Sales Champion
 
@@ -56,6 +56,13 @@ _Generated: 2026-12-23T13:21:40.584Z_
 - **URL:** [https://apply.workable.com/j/F5C36F4BBC](https://apply.workable.com/j/F5C36F4BBC)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### Freelance Food Safety Lead Auditor | Romania (Multiple Locations)
+
+- **URL:** [https://apply.workable.com/j/5B6413DDFA](https://apply.workable.com/j/5B6413DDFA)
+- **Work Mode:** on-site
+- **Location:** Românași
 - **Status:** scraped
 
 ### Mechanical Integrity Engineer
